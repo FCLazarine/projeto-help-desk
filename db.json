@@ -1,0 +1,22 @@
+{
+  "users": [
+    { "id": "u1", "name": "Admin", "email": "admin@demo.com", "password": "123", "role": "ADMIN" },
+    { "id": "u2", "name": "Tecnico", "email": "tecnico@demo.com", "password": "123", "role": "TECH" },
+    { "id": "u3", "name": "Cliente", "email": "cliente@demo.com", "password": "123", "role": "CLIENT" }
+  ],
+  "tickets": [
+    {
+      "id": "t1",
+      "title": "Internet caiu",
+      "description": "Sem conexão desde 10h.",
+      "priority": "ALTA",
+      "status": "ABERTO",
+      "clientId": "u3",
+      "techId": "u2",
+      "createdAt": "2024-01-10T12:00:00.000Z",
+      "comments": [
+        { "by": "u3", "message": "Começou hoje cedo.", "at": "2024-01-10T12:01:00.000Z" }
+      ]
+    }
+  ]
+}
